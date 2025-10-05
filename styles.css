@@ -1,0 +1,31 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 20px;
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    text-align: center;
+    width: 400px;
+    /* margin-left: auto;
+    margin-right: auto; */
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 8px solid #d8cefe;
+    color: #2b2839;
+    background: #86a177
+
+}
+
+.italic {
+    font-style: italic;
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
